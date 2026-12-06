@@ -1,0 +1,19 @@
+CIFAR-10 (University of Toronto, Alex Krizhevsky)
+
+Official page:
+
+https://www.cs.toronto.edu/~kriz/cifar.html
+
+Direct download (Python version):
+
+https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz
+
+STL-10 (Stanford, Adam Coates)
+
+Official page:
+
+https://cs.stanford.edu/~acoates/stl10/
+
+Direct download (binary version):
+
+http://ai.stanford.edu/~acoates/stl10/stl10_binary.tar.gz
